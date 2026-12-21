@@ -1,0 +1,131 @@
+/* 1. Colores y tipografía del proyecto. Identidad visual provisional. */
+:root {
+    --verde: #174438;
+    --verde-oscuro: #103428;
+    --verde-claro: #edf3ee;
+    --dorado: #e9c58a;
+    --marfil: #fbfaf6;
+    --texto: #22372e;
+    --gris: #58655e;
+    --borde: #dce4dc;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background-color: var(--marfil);
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+}
+
+h2 { font-size: clamp(1.9rem, 3.6vw, 2.85rem); margin-bottom: 1.1rem; }
+h3 { font-size: 1.25rem; font-weight: 650; line-height: 1.35; }
+a { color: var(--verde); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid #b17b30;
+    outline-offset: 3px;
+}
+[hidden] { display: none !important; }
+section { scroll-margin-top: 90px; }
+.salto { background: white; padding: 12px; z-index: 5; }
+
+/* 2. Navegación Bootstrap personalizada. */
+.cabecera {
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    border-bottom: 1px solid var(--borde);
+}
+.navbar { min-height: 82px; }
+.marca { color: var(--verde); font-family: Georgia, serif; font-weight: bold; font-size: 1.3rem; }
+.titulo-marca { font-size: inherit; font-weight: inherit; letter-spacing: normal; line-height: 1.15; }
+.marca small, .marca-nombre small { display: block; font-family: system-ui, sans-serif; font-weight: 600; font-size: .65rem; letter-spacing: .22em; text-transform: uppercase; }
+.logo { width: 66px; max-height: 52px; object-fit: contain; }
+.nav-link { color: var(--texto); font-weight: 500; }
+.nav-link:hover { color: var(--verde); text-decoration: underline; text-underline-offset: 5px; }
+.navbar-toggler { border-color: #cbd9d0; }
+
+/* 3. Portada. */
+.portada {
+    padding: clamp(3rem, 7vw, 6.5rem) 0;
+    color: white;
+    background: linear-gradient(120deg, #103428 0%, #235d49 100%);
+}
+.titulo-portada { font-size: clamp(2.8rem, 5.5vw, 5rem); max-width: 15ch; margin: 0 0 1.4rem; }
+.ubicacion { color: #f4d7a4; font-weight: 600; font-size: .85rem; letter-spacing: .06em; margin-bottom: 1.25rem; }
+
+.introduccion { color: #e2eae3; max-width: 55ch; }
+.foto-portada { border-radius: 20px; overflow: hidden; border: 1px solid #ffffff36; background: #254b3d; box-shadow: 0 18px 50px #08251d66; }
+.foto-portada img { max-width: 100%; display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.foto-portada figcaption { font-size: .75rem; padding: .7rem 1rem; color: #e5eae3; }
+.foto-portada a { color: #f9deae; }
+
+/* 4. Botones. */
+.btn { font-weight: 600; border-radius: 9px; padding: .7rem 1.05rem; }
+.btn-verde { background-color: var(--verde); color: white; border: 1px solid var(--verde); }
+.btn-verde:hover, .btn-verde:focus { background-color: var(--verde-oscuro); color: white; border-color: var(--verde-oscuro); }
+.btn-dorado { background-color: var(--dorado); border: 1px solid var(--dorado); color: var(--verde-oscuro); }
+.btn-dorado:hover, .btn-dorado:focus { background-color: #ffe0aa; color: var(--verde-oscuro); }
+.btn-outline-verde { border: 1px solid var(--verde); color: var(--verde); background: transparent; }
+.btn-outline-verde:hover, .btn-outline-verde:focus { background-color: var(--verde); color: white; }
+
+/* 5. Secciones, logo, tarjetas y contenido multimedia. */
+.seccion { padding: clamp(3.25rem, 6vw, 5.75rem) 0; }
+.fondo-suave { background: var(--verde-claro); }
+.encabezado-seccion { max-width: 650px; }
+.encabezado-seccion p { color: var(--gris); }
+.panel-marca { background: white; border: 1px solid var(--borde); min-height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 18px; box-shadow: 0 12px 30px #173d3020; }
+.logo-presentacion { max-width: 240px; max-height: 135px; object-fit: contain; margin: 1rem; }
+.marca-nombre { font-family: Georgia, serif; font-size: 2rem; color: var(--verde); line-height: 1.2; margin: .7rem 0 1rem; font-weight: bold; }
+.card { border: 1px solid var(--borde); border-radius: 15px; background: white; }
+.servicio { box-shadow: 0 5px 14px #173d3009; transition: transform .2s, box-shadow .2s; }
+.servicio:hover { transform: translateY(-5px); box-shadow: 0 10px 24px #173d301a; }
+.servicio .card-title { color: var(--verde); font-size: 1.15rem; }
+.servicio .card-text { color: var(--gris); font-size: .95rem; }
+.icono-servicio { font-size: 1.65rem; display: grid; width: 48px; height: 48px; place-items: center; border-radius: 10px; color: var(--verde); background: var(--verde-claro); margin: 0 0 1rem; }
+.propuesta, .recomendacion { border-left: 4px solid #bf9354; background: #fffaf0; border-radius: 0 12px 12px 0; }
+.multimedia .card-body { padding: 1.5rem; }
+.ratio, .video-vertical { background: #15251e; border-radius: 10px; overflow: hidden; }
+.video-vertical { width: min(100%, 325px); aspect-ratio: 9 / 16; margin: auto; }
+.video-vertical iframe { width: 100%; height: 100%; border: none; }
+iframe { border: 0; }
+
+/* 6. Formulario y pie de página. */
+.formulario { box-shadow: 0 10px 30px #173d3010; }
+.form-label { font-weight: 600; }
+.form-control { border-color: #bdc9c0; border-radius: 8px; padding: .7rem .85rem; }
+.form-control:focus { border-color: var(--verde); box-shadow: 0 0 0 .2rem #17443822; }
+.datos-contacto { font-style: normal; }
+.pie-pagina { color: #dce7df; background-color: var(--verde-oscuro); font-size: .9rem; padding: 2.2rem 0; }
+.pie-pagina a { color: var(--dorado); }
+.nombre-pie { font-size: 1.13rem; font-weight: 700; color: white; }
+
+/* 7. Media query: adaptación personalizada para celulares. */
+@media (max-width: 575.98px) {
+    .navbar { min-height: 68px; }
+    .marca { font-size: 1.05rem; }
+    .logo { width: 48px; }
+    .portada { padding: 2.8rem 0; }
+    .titulo-portada { font-size: 2.65rem; }
+    .portada .btn { width: 100%; }
+    .seccion { padding: 2.6rem 0; }
+    .panel-marca { margin: 0 !important; }
+    .multimedia .card-body, .formulario .card-body { padding: 1rem !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .servicio { transition: none; }
+    .servicio:hover { transform: none; }
+}

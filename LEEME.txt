@@ -1,0 +1,8 @@
+Copia en esta carpeta el archivo logo.jpg que utilizaste en Semana 3.
+No se incluye un logotipo inventado. La página presenta el nombre de la marca
+si todavía no existe la imagen.
+
+La fotografía de la portada se carga desde Wikimedia Commons:
+https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Ba%C3%B1os_de_Agua_Santa.JPG
+Autor: David C. S. | CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+Es una fotografía de contexto, no una propiedad en venta. La vista puede recortarse mediante CSS.
